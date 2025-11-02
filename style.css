@@ -1,7 +1,6 @@
 body {
     background-color: rgb(217, 210, 210);
     font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
     padding-top: 50px;
 }
 h1 {
@@ -53,6 +52,11 @@ p {
     color: coral;
     text-align: center;
     font-weight: bold;
-    
-
+}
+h2 {
+    color: rgb(42, 68, 116);
+}
+li {
+    color: white;
+    font-weight: bold;
 }
